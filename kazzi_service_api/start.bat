@@ -1,0 +1,3 @@
+@echo off
+echo Starting KAZZI Service API...
+node -r ts-node/register src/index.ts
